@@ -24,3 +24,8 @@ where count is the total number of books in the database, next and previous cont
 ## Google Firebase
 
 https://firebase.google.com/
+
+### How to add and initialise the authentication SDK is documented here
+
+https://firebase.google.com/docs/auth/web/start?authuser=0
+
