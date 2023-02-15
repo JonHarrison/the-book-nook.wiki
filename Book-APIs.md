@@ -1,6 +1,6 @@
 This page documents the Book APIs evaluated for use in this project
 
-### References
+## References
 
 https://rapidapi.com/collection/best-book-api/
 https://justamouse.com/gutenberg-http/
