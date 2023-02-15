@@ -1,6 +1,6 @@
 # Application authentication
 
-Will be provided using Google firebase
+Is provided using Google Firebase
 
 ## Google Firebase
 
