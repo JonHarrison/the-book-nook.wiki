@@ -1,4 +1,4 @@
-# This page documents the Book APIs evaluated for use in this project
+This page documents the Book APIs evaluated for use in this project
 
 ### References
 
