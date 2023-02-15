@@ -28,7 +28,7 @@ https://developers.google.com/books/docs/v1/using
 
 Example book title search https://developers-dot-devsite-v2-prod.appspot.com/books/docs/viewer/examples/booksapi-titlesearch . The developer's guide is available here https://developers.google.com/books/docs/viewer/developers_guide
 
-Example book list query https://developers.google.com/books/docs/v1/reference/volumes/list
+Example book list query https://developers.google.com/books/docs/v1/reference/volumes/list and an example of using the API to perform an advanced search can be accessed here https://books.google.co.uk/advanced_book_search
 
 The API offers a volume search and returns a JSON object. To search for harry potter for example https://www.googleapis.com/books/v1/volumes?q=harry+potter
 
