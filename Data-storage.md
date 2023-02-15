@@ -1,4 +1,4 @@
-# Data storage
+# Google Firebase database options
 
 Since the project is using Firebase for authentication it makes sense to investigate the database options Google provides.
 
