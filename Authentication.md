@@ -10,4 +10,4 @@ https://firebase.google.com/docs/auth/web/start?authuser=0
 
 ### Options
 
-The application provides email and Google sign-in options (although many other options are supported).
+The application implements email and Google sign-in options (although many other options are provided by Google).
