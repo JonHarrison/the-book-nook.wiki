@@ -1,4 +1,6 @@
-# The app follows the SPA (single page application) React model with the react-router-dom component for routing between pages
+# Page hierarchy
+
+The app follows the SPA (single page application) React model with the react-router-dom component for routing between pages
 
 \ - the root page contains the landing page
 \login - user login page
