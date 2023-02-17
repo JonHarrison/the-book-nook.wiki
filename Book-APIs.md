@@ -53,3 +53,87 @@ https://www.googleapis.com/books/v1/volumes?q=all&maxResults=40&startIndex=81
 
 Google also offers an embedded viewer which will preview the book, examples are available here https://developers.google.com/books/docs/viewer/examples
 
+### Example output from the Google API
+
+`
+"kind": "books#volumes",
+"totalItems": 7047,
+"items": [
+{
+"kind": "books#volume",
+"id": "3WSPEAAAQBAJ",
+"etag": "I6EJKk44m+Y",
+"selfLink": "https://www.googleapis.com/books/v1/volumes/3WSPEAAAQBAJ",
+"volumeInfo": {
+"title": "Winners Take All",
+"subtitle": "The Elite Charade of Changing the World",
+"authors": [
+"Anand Giridharadas"
+],
+"publisher": "National Geographic Books",
+"publishedDate": "2019-10-01",
+"description": "NEW YORK TIMES BESTSELLER • The groundbreaking investigation of how the global elite's efforts to \"change the world\" preserve the status quo and obscure their role in causing the problems they later seek to solve. An essential read for understanding some of the egregious abuses of power that dominate today’s news. \"Impassioned.... Entertaining reading.” —The Washington Post Anand Giridharadas takes us into the inner sanctums of a new gilded age, where the rich and powerful fight for equality and justice any way they can—except ways that threaten the social order and their position atop it. They rebrand themselves as saviors of the poor; they lavishly reward “thought leaders” who redefine “change” in ways that preserve the status quo; and they constantly seek to do more good, but never less harm. Giridharadas asks hard questions: Why, for example, should our gravest problems be solved by the unelected upper crust instead of the public institutions it erodes by lobbying and dodging taxes? His groundbreaking investigation has already forced a great, sorely needed reckoning among the world’s wealthiest and those they hover above, and it points toward an answer: Rather than rely on scraps from the winners, we must take on the grueling democratic work of building more robust, egalitarian institutions and truly changing the world—a call to action for elites and everyday citizens alike.",
+"industryIdentifiers": [
+{
+"type": "ISBN_13",
+"identifier": "9781101972670"
+},
+{
+"type": "ISBN_10",
+"identifier": "110197267X"
+}
+],
+"readingModes": {
+"text": true,
+"image": false
+},
+"pageCount": 0,
+"printType": "BOOK",
+"categories": [
+"Social Science"
+],
+"averageRating": 4,
+"ratingsCount": 11,
+"maturityRating": "NOT_MATURE",
+"allowAnonLogging": false,
+"contentVersion": "preview-1.0.0",
+"panelizationSummary": {
+"containsEpubBubbles": false,
+"containsImageBubbles": false
+},
+"imageLinks": {
+"smallThumbnail": "http://books.google.com/books/content?id=3WSPEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+"thumbnail": "http://books.google.com/books/content?id=3WSPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+},
+"language": "en",
+"previewLink": "http://books.google.co.uk/books?id=3WSPEAAAQBAJ&dq=all&hl=&cd=1&source=gbs_api",
+"infoLink": "http://books.google.co.uk/books?id=3WSPEAAAQBAJ&dq=all&hl=&source=gbs_api",
+"canonicalVolumeLink": "https://books.google.com/books/about/Winners_Take_All.html?hl=&id=3WSPEAAAQBAJ"
+},
+"saleInfo": {
+"country": "GB",
+"saleability": "NOT_FOR_SALE",
+"isEbook": false
+},
+"accessInfo": {
+"country": "GB",
+"viewability": "NO_PAGES",
+"embeddable": false,
+"publicDomain": false,
+"textToSpeechPermission": "ALLOWED",
+"epub": {
+"isAvailable": false
+},
+"pdf": {
+"isAvailable": false
+},
+"webReaderLink": "http://play.google.com/books/reader?id=3WSPEAAAQBAJ&hl=&source=gbs_api",
+"accessViewStatus": "NONE",
+"quoteSharingAllowed": false
+},
+"searchInfo": {
+"textSnippet": "His groundbreaking investigation has already forced a great, sorely needed reckoning among the world’s wealthiest and those they hover above, and it points toward an answer: Rather than rely on scraps from the winners, we must take on the ..."
+}
+}
+]
+}`
