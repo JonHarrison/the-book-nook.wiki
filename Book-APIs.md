@@ -24,6 +24,8 @@ where count is the total number of books in the database, next and previous cont
 
 https://developers.google.com/books/docs/v1/using
 
+https://developers.google.com/books/docs/v1/reference/?apix=true
+
 Example book title search https://developers-dot-devsite-v2-prod.appspot.com/books/docs/viewer/examples/booksapi-titlesearch . The developer's guide is available here https://developers.google.com/books/docs/viewer/developers_guide
 
 Example book list query https://developers.google.com/books/docs/v1/reference/volumes/list and an example of using the API to perform an advanced search can be accessed here https://books.google.co.uk/advanced_book_search
