@@ -15,6 +15,8 @@
 
 When development on a branch is complete and ready to be merged a pull request (PR) is raised from the branch into the development branch. This can be reviewed and approved by anyone on the team.
 
+When raising a PR remember to set yourself as Assignee, add relevant reviewers, set the project and milestone and ensure the PR is linked to the relevant issue which will be automatically closed once the PR is approved and merged
+
 ***
 
 ### 3. Once the milestone for the MVP has been reached publish
