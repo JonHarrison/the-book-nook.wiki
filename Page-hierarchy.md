@@ -9,3 +9,7 @@ The app follows the React SPA (single page application) model with react-router-
 /signup - user sign-up page
 
 /library - the user library
+
+/contact - the contact page
+
+/search - the book search page
